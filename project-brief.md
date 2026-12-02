@@ -1,0 +1,4 @@
+FinWise Co.
+You're a Senior PM at FinWise Co., a SaaS company that makes financial-management software for small businesses. FinWise has just reached product-market fit and is betting on a product-led motion: a reverse trial, where the product has to turn free users into paying customers. In the numbers, it stalls. About 2% of trials convert to paid, one-year retention sits at 40%, and most of the marketing budget still goes to ads that buy trial sign-ups.
+The challenge: somewhere across the funnel, the experience fails to create the value that makes users stay, refer others and spend more. You diagnose where that breakdown happens and turn a leaky growth engine into a self-sustaining one.
+Your goal: build a data-backed experimentation and growth strategy across the full funnel, one that gives FinWise a credible path to sustainable revenue growth over the next 12 months without leaning on paid acquisition.
